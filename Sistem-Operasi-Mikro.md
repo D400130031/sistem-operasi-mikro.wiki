@@ -56,4 +56,5 @@ Setiap 14 pin digital pada arduino dapat digunakan sebagai input atau output, me
 
 * LED
 
-13. Ini adalah dibuat untuk koneksi LED ke digital pin 13. Ketika pin bernilai HIGH, LED hidup, ketika pin LOW, LED mati.
+Ini adalah dibuat untuk koneksi LED ke digital pin 13. Ketika pin bernilai HIGH, LED hidup, ketika pin LOW, LED mati.
+
